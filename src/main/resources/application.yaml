@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: SpringBootOAuth2Resource
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:7080/realms/master
+          jwk-set-uri: http://localhost:7080/realms/master/protocol/openid-connect/certs
+server:
+  port: 8087
+
